@@ -1,0 +1,1 @@
+This is just a super basic mini project I built myself to understand the concept of Asynchronous JS and how API's work in real world applications!
